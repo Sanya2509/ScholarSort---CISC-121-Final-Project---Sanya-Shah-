@@ -272,4 +272,5 @@ I developed ScholarSort as my CISC 121 final project, implementing the Merge Sor
 AI Acknowledgment: ChatGPT was used as an assistance tool during development for understanding programming concepts, troubleshooting code, refining explanations and improving project documentation. The Merge Sort implementation and application were developed and reviewed as part of this project.
 
 AI Conversation Link:
-[View the ScholarSort GitHub Repository](https://github.com/Sanya2509/ScholarSort---CISC-121-Final-Project---Sanya-Shah-)
+
+Github Repository Link: [View the ScholarSort GitHub Repository](https://github.com/Sanya2509/ScholarSort---CISC-121-Final-Project---Sanya-Shah-)
