@@ -114,33 +114,30 @@ The scholarship ranking problem can be divided into the following steps:
    
 Four Pillars of Computational Thinking:
 1. Decomposition
-The scholarship ranking problem is divided into smaller steps:
 
--Collect applicant information, including name, GPA, volunteer hours and essay score.
--Validate the entered information.
--Calculate each applicant's weighted score.
--Store applicants and their scores.
--Apply Merge Sort to divide the applicant list into smaller sublists.
--Merge the sublists in descending score order.
--Display the final rankings and allow users to view a shortlist.
+The scholarship-ranking problem is broken down into smaller, manageable steps. First, the user enters applicant information, including their name, GPA, volunteer hours and essay score. The application then validates the information, calculates each applicant's weighted score and stores the applicant's details. Once the applicants have been entered, Merge Sort divides the list into smaller sublists until each sublist contains one applicant. These sublists are then merged in descending order of their scores. Finally, the application displays the ranked applicants and allows the user to view the shortlist or manage applicant records.
 
 2. Pattern Recognition
 
-Merge Sort repeatedly follows the same pattern: divide a list into smaller halves until each sublist contains one element, then compare and merge the elements in sorted order. During merging, the applicant with the higher score is placed first. This pattern is repeated at every level until one fully sorted list remains.
+Merge Sort repeatedly follows the same divide-and-conquer pattern. It divides the applicant list into smaller halves until each sublist contains one applicant. During the merging process, it compares the applicants' calculated scores and places the applicant with the higher score first. This comparison and merging process is repeated at every level until all applicants are combined into one fully sorted list in descending order. The same comparison pattern is applied regardless of the number of applicants being ranked.
 
 3. Abstraction
 
-The application focuses on the information necessary to rank applicants: their names and calculated scores. The GPA, volunteer hours and essay score are used to calculate the final weighted score. The visualisation shows the original list, divisions, merging stages and final rankings, while internal implementation details such as recursive function calls and index updates are not displayed.
+ScholarSort focuses on the information necessary for ranking applicants, particularly their names and calculated scores. Although GPA, volunteer hours and essay scores are entered separately, they are combined into one weighted score for the ranking process. The Merge Sort visualisation displays the original applicant list, the divisions into smaller sublists, the merging stages and the final sorted rankings. These are the most important steps for users to understand how the algorithm works. Internal implementation details, such as recursive function calls, index updates and temporary variables, are not displayed because they are not necessary for understanding the sorting process.
 
 4. Algorithm Design
-   
-The application follows an input-processing-output structure:
-Input: The user enters applicant details through the Gradio interface.
-Processing: ScholarSort validates the information, calculates weighted scores and applies Merge Sort.
-Output: The application displays the ranked applicants, shortlist and Merge Sort visualisation.
 
-5. Data Types and Structures
-   
+ScholarSort follows an input-processing-output structure through its Gradio graphical user interface (GUI).
+
+Input: Users enter applicant details, including their name, GPA, volunteer hours and essay score, through the application interface.
+
+Processing: The application validates the entered information, calculates the weighted score out of 100 and uses Merge Sort to arrange applicants in descending order.
+
+Output: Users can view the applicant database, ranked results, scholarship shortlist and Merge Sort visualisation. They can also add or delete applicant records and interact with the application's learning features.
+
+
+-Data Types and Structures
+  
 ScholarSort uses:
 -Strings: Applicant names.
 -Floating-point numbers: GPA, essay scores and calculated weighted scores.
