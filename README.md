@@ -12,13 +12,12 @@ ScholarSort is a scholarship applicant ranking system designed to organise appli
 
 
 
-
-
 **2. Chosen Algorithm: Merge Sort**
 Merge Sort was selected because it efficiently sorts applicant scores using a divide-and-conquer approach. The algorithm repeatedly divides the list of applicants into smaller sections, sorts those sections and merges them back together in descending order.
 
 Why Merge Sort Fits the Problem:
 -Merge Sort is suitable for ScholarSort because the application needs to rank scholarship applicants according to their calculated scores, from highest to lowest. Each applicant has a GPA, volunteer hours and essay score, which are combined into a weighted score out of 100.
+
 -Merge Sort efficiently handles a list of applicants using the divide-and-conquer approach. Its time complexity is O(n log n), making it appropriate as the number of applicants increases. It also preserves the original relative order of applicants with equal scores because the merge step selects from the left sublist when scores are equal.
 
 Time Complexity: O(n log n)
@@ -28,9 +27,13 @@ Auxiliary Space Complexity: O(n)
 The application assumes that:
 
 -Each applicant has a name, GPA, volunteer hours and essay score.
+
 -GPA is measured on a 4.3 scale.
+
 -Essay scores are measured out of 100.
+
 -Higher weighted scores indicate stronger scholarship applications.
+
 -Volunteer hours contribute up to the maximum allocated 20 points.
 
 Preconditions and Input Validation:
@@ -39,8 +42,11 @@ The applicant list does not need to be sorted before Merge Sort runs. The algori
 
 Before an applicant is added, ScholarSort checks that:
 -The applicant's name is not empty.
+
 -GPA is provided and falls between 0 and 4.3.
+
 -Volunteer hours are provided and are not negative.
+
 -The essay score is provided and falls between 0 and 100.
 
 If an entry is missing or outside the permitted range, the application displays a validation error instead of adding the applicant. Once the information is valid, the application calculates the weighted score and stores the applicant's record.
@@ -48,9 +54,13 @@ If an entry is missing or outside the permitted range, the application displays 
 What the User Sees During the Merge Sort Simulation
 The Merge Sort visualisation presents the algorithm's main stages using labelled groups of applicants:
 -Original Applicant List: Displays the applicants before the recursive divisions begin.
+
 -Recursive Divisions: Shows how the original list is repeatedly divided into smaller sublists.
+
 -Single Element: Shows the base case, where each sublist contains one applicant and is therefore considered sorted.
+
 -Merging Sorted Groups: Displays the groups being combined into sorted lists, with applicants arranged according to their scores.
+
 -Final Sorted List: Displays all applicants in descending score order, from the highest score to the lowest.
 
 The labels distinguish the original list, divided sublists, merge stages and final ranking. The visualisation updates when applicants are added or deleted, allowing users to see how the applicant list is reorganised.
