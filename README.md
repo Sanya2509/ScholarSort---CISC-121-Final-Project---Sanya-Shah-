@@ -130,10 +130,15 @@ Each applicant receives a score out of 100 using the following weighted calculat
 •	GPA: 40%
 •	Volunteer hours: 20%
 •	Essay score: 40%
+
 The scoring formula is:
+
 gpa_score = (gpa/4.3)*40
+
 volunteer_score = (min(hours, 100) / 100)*20
+
 essay_score = (essay/100)*40
+
 final_score = gpa_score+ volunteer_score + essay_score
 
 
