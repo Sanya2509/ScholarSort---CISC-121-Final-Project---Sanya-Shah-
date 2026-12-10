@@ -154,6 +154,7 @@ python app.py
 6. Render Deployment
    
 **Live Application:** [ScholarSort – Scholarship Ranking System](https://scholarsort-cisc-121-final-project-sanya.onrender.com/)
+
 ScholarSort is deployed on Render and can be accessed through the link above.
 
 7. Testing & Verification
