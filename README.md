@@ -11,19 +11,49 @@ ScholarSort is a scholarship applicant ranking system designed to organise appli
 2. Chosen Algorithm: Merge Sort
 Merge Sort was selected because it efficiently sorts applicant scores using a divide-and-conquer approach. The algorithm repeatedly divides the list of applicants into smaller sections, sorts those sections and merges them back together in descending order.
 
-Why Merge Sort?
-•	Efficient for sorting larger lists of applicants.
-•	Has a consistent time complexity of O(nlogn).
-•	Maintains the relative order of applicants with equal scores through stable merging.
+Why Merge Sort Fits the Problem:
+-Merge Sort is suitable for ScholarSort because the application needs to rank scholarship applicants according to their calculated scores, from highest to lowest. Each applicant has a GPA, volunteer hours and essay score, which are combined into a weighted score out of 100.
+-Merge Sort efficiently handles a list of applicants using the divide-and-conquer approach. Its time complexity is O(n log n), making it appropriate as the number of applicants increases. It also preserves the original relative order of applicants with equal scores because the merge step selects from the left sublist when scores are equal.
 
 Time Complexity: O(n log n)
 Auxiliary Space Complexity: O(n)
 
 
+The application assumes that:
+
+-Each applicant has a name, GPA, volunteer hours and essay score.
+-GPA is measured on a 4.3 scale.
+-Essay scores are measured out of 100.
+-Higher weighted scores indicate stronger scholarship applications.
+-Volunteer hours contribute up to the maximum allocated 20 points.
+
+Preconditions and Input Validation:
+
+The applicant list does not need to be sorted before Merge Sort runs. The algorithm accepts applicants in any order and produces a ranked list from highest to lowest.
+
+Before an applicant is added, ScholarSort checks that:
+-The applicant's name is not empty.
+-GPA is provided and falls between 0 and 4.3.
+-Volunteer hours are provided and are not negative.
+-The essay score is provided and falls between 0 and 100.
+
+If an entry is missing or outside the permitted range, the application displays a validation error instead of adding the applicant. Once the information is valid, the application calculates the weighted score and stores the applicant's record.
+
+What the User Sees During the Merge Sort Simulation
+The Merge Sort visualisation presents the algorithm's main stages using labelled groups of applicants:
+-Original Applicant List: Displays the applicants before the recursive divisions begin.
+-Recursive Divisions: Shows how the original list is repeatedly divided into smaller sublists.
+-Single Element: Shows the base case, where each sublist contains one applicant and is therefore considered sorted.
+-Merging Sorted Groups: Displays the groups being combined into sorted lists, with applicants arranged according to their scores.
+-Final Sorted List: Displays all applicants in descending score order, from the highest score to the lowest.
+
+The labels distinguish the original list, divided sublists, merge stages and final ranking. The visualisation updates when applicants are added or deleted, allowing users to see how the applicant list is reorganised.
+
 3. Demo – Screenshots / Video
 
+
 4. Problem Breakdown & Computational Thinking
-   
+
 Problem Breakdown:
 The scholarship ranking problem can be divided into the following steps:
 1.	Collect applicant information, including name, GPA, volunteer hours and essay score.
@@ -34,18 +64,39 @@ The scholarship ranking problem can be divided into the following steps:
 6.	Display the ranked applicants.
 7.	Allow users to manage applicants and view the ranking results.
    
-4 Pillars of Computational Thinking
+Four Pillars of Computational Thinking:
 1. Decomposition
-The problem was divided into smaller tasks: collecting applicant information, validating inputs, calculating weighted scores, sorting applicants and displaying the results. Each task contributes to the overall ranking system.
+The scholarship ranking problem is divided into smaller steps:
+
+-Collect applicant information, including name, GPA, volunteer hours and essay score.
+-Validate the entered information.
+-Calculate each applicant's weighted score.
+-Store applicants and their scores.
+-Apply Merge Sort to divide the applicant list into smaller sublists.
+-Merge the sublists in descending score order.
+-Display the final rankings and allow users to view a shortlist.
+
 2. Pattern Recognition
-Every applicant follows the same scoring process and is evaluated using the same three criteria. The repeated pattern allows the scoring calculation to be performed consistently for every applicant. Similarly, Merge Sort repeatedly divides lists and merges sorted sections.
+
+Merge Sort repeatedly follows the same pattern: divide a list into smaller halves until each sublist contains one element, then compare and merge the elements in sorted order. During merging, the applicant with the higher score is placed first. This pattern is repeated at every level until one fully sorted list remains.
+
 3. Abstraction
-The system focuses on the information needed to rank applicants: GPA, volunteer hours and essay scores. Other information that does not affect the ranking is excluded from the calculation. The interface presents the final scores and rankings without requiring users to understand every internal step of the algorithm.
+
+The application focuses on the information necessary to rank applicants: their names and calculated scores. The GPA, volunteer hours and essay score are used to calculate the final weighted score. The visualisation shows the original list, divisions, merging stages and final rankings, while internal implementation details such as recursive function calls and index updates are not displayed.
+
 4. Algorithm Design
 The application follows an input-processing-output structure:
-•	Input: Applicant names, GPA, volunteer hours and essay scores.
-•	Processing: Validate inputs, calculate weighted scores and apply Merge Sort.
-•	Output: Display applicants in descending order of their final scores.
+Input: The user enters applicant details through the Gradio interface.
+Processing: ScholarSort validates the information, calculates weighted scores and applies Merge Sort.
+Output: The application displays the ranked applicants, shortlist and Merge Sort visualisation.
+
+5. Data Types and Structures
+ScholarSort uses:
+-Strings: Applicant names.
+-Floating-point numbers: GPA, essay scores and calculated weighted scores.
+-Integers: Volunteer hours.
+-Lists: Collections of applicant records and the smaller sublists used by Merge Sort.
+-Dictionaries: Individual applicant records containing their details and calculated scores.
 
 Scoring Formula
 Each applicant receives a score out of 100 using the following weighted calculation:
@@ -59,7 +110,34 @@ essay_score = (essay/100)*40
 final_score = gpa_score+ volunteer_score + essay_score
 
 
-Algorithm Flowchart
+Algorithm Flowchart:
+flowchart TD
+    A(["Start ScholarSort"]) --> B["Enter applicant details"]
+    B --> C["Validate input"]
+    C --> D{"Is input valid?"}
+    D -->|No| E["Display error message"]
+    E --> B
+    D -->|Yes| F["Calculate weighted score"]
+    F --> G["Store applicant record"]
+    G --> H["Collect applicant records"]
+    H --> I["Divide list into smaller sublists"]
+    I --> J["Continue dividing until single-element lists"]
+    J --> K["Merge sublists in descending score order"]
+    K --> L["Display ranked applicants"]
+    L --> M{"Select an action"}
+    M -->|View shortlist| N["Display top-ranked applicants"]
+    M -->|Delete applicant| O["Remove selected applicant"]
+    M -->|View rankings| L
+    N --> P(["End"])
+    O --> L
+    classDef start fill:#f4dce8,stroke:#9b456c,color:#35182a,stroke-width:2px
+    classDef process fill:#f8eaf1,stroke:#ad6687,color:#35182a
+    classDef decision fill:#fce8f1,stroke:#9b456c,color:#35182a,stroke-width:2px
+    classDef result fill:#e9c7d9,stroke:#843b60,color:#35182a,stroke-width:2px
+    class A,P start
+    class B,C,E,F,G,H,I,J,K,O process
+    class D,M decision
+    class L,N result
 
 
 6. Steps to Run the Application
@@ -69,24 +147,26 @@ Requirements:
 •	Plotly
 
 Installation:
-1.	Download this GitHub repository.
-2.	Open a terminal in the project folder.
-3.	Install the required dependencies: 
+-Download this GitHub repository.
+-Open a terminal in the project folder.
+-Install the required dependencies: 
 pip install -r requirements.txt
-4.	Run the application:
+-Run the application:
 python app.py
-5.	Open the local URL displayed in the terminal to access ScholarSort.
+-Open the local URL displayed in the terminal to access ScholarSort.
+
+   
 6. Render Deployment
    
 **Live Application:** [ScholarSort – Scholarship Ranking System](https://scholarsort-cisc-121-final-project-sanya.onrender.com/)
 ScholarSort is deployed on Render and can be accessed through the link above.
 
-8. Testing & Verification
+7. Testing & Verification
 
-9. Author & AI Acknowledgment
+8. Author & AI Acknowledgment
     
 Author: Sanya Shah
-Course: CISC 121 – Queen's University
+Course: CISC 121 - Queen's University
 I developed ScholarSort as my CISC 121 final project, implementing the Merge Sort algorithm in Python and building an interactive interface using Gradio.
 AI Acknowledgment: ChatGPT was used as an assistance tool during development for understanding programming concepts, troubleshooting code, refining explanations and improving project documentation. The Merge Sort implementation and application were developed and reviewed as part of this project.
 
