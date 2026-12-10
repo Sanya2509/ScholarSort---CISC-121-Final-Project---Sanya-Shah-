@@ -246,6 +246,24 @@ Evidence:
 ![Test 3 - Slider Boundary Validation](test%203%20slider%20boundary.png)
 
 
+
+Test 4: Quiz Navigation and Answer Validation
+Objective: Verify that the quiz prevents users from proceeding without selecting and submitting an answer.
+
+Test Input: Attempt to continue to the next question without selecting an answer.
+
+Expected Result: The application should prevent progression and display a validation message asking the user to select an answer before submitting.
+
+Actual Result: The application displayed "Select an answer before submitting." when no answer was selected.
+
+Status: PASS
+
+Evidence:
+
+![Test 4 - Quiz Validation](test%204%20quiz%20validation.png)
+
+
+
 8. Author & AI Acknowledgment
     
 Author: Sanya Shah
