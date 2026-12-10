@@ -110,7 +110,9 @@ essay_score = (essay/100)*40
 final_score = gpa_score+ volunteer_score + essay_score
 
 
-Algorithm Flowchart:
+Algorithm Flowchart
+The following flowchart illustrates the ScholarSort process.
+```mermaid
 flowchart TD
     A(["Start ScholarSort"]) --> B["Enter applicant details"]
     B --> C["Validate input"]
@@ -130,6 +132,7 @@ flowchart TD
     M -->|View rankings| L
     N --> P(["End"])
     O --> L
+```
 
 
 6. Steps to Run the Application
