@@ -57,7 +57,7 @@ Note: The demo video is relatively large (16.1 MB). If it does not open directly
 Alternatively, you can watch the full ScholarSort demonstration on Google Drive - https://drive.google.com/file/d/1Ssz_EInLTdEjGc8etkgRIJF3ksXyl130/view?usp=sharing
 
 
-5. Problem Breakdown & Computational Thinking
+4. Problem Breakdown & Computational Thinking
 
 Problem Breakdown:
 The scholarship ranking problem can be divided into the following steps:
@@ -140,7 +140,7 @@ flowchart TD
 ```
 
 
-6. Steps to Run the Application
+5. Steps to Run the Application
 Requirements:
 •	Python 3
 •	Gradio
