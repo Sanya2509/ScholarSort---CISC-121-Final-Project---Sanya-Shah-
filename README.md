@@ -54,7 +54,7 @@ The labels distinguish the original list, divided sublists, merge stages and fin
 [Watch the ScholarSort Demo](Demo%20Video.MP4)
 
 Note: The demo video is relatively large (16.1 MB). If it does not open directly in your browser, please download the video to watch it.
-Alternatively, you can watch the full ScholarSort demonstration on Google Drive - https://drive.google.com/file/d/1Ssz_EInLTdEjGc8etkgRIJF3ksXyl130/view?usp=sharing
+Alternatively, you can watch the full ScholarSort demonstration on [Google Drive](https://drive.google.com/file/d/1Ssz_EInLTdEjGc8etkgRIJF3ksXyl130/view?usp=sharing).
 
 
 4. Problem Breakdown & Computational Thinking
