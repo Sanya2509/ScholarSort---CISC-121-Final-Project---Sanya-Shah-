@@ -50,30 +50,34 @@ The Merge Sort visualisation presents the algorithm's main stages using labelled
 The labels distinguish the original list, divided sublists, merge stages and final ranking. The visualisation updates when applicants are added or deleted, allowing users to see how the applicant list is reorganised.
 
 
-3. Demo – Screenshots / Video
+3. Python App Demo Video:
 [Watch the ScholarSort Demo](Demo%20Video.MP4)
 
 Note: The demo video is relatively large (16.1 MB). If it does not open directly in your browser, please download the video to watch it.
 Alternatively, you can watch the full ScholarSort demonstration on [Google Drive](https://drive.google.com/file/d/1Ssz_EInLTdEjGc8etkgRIJF3ksXyl130/view?usp=sharing).
 
-Application Screenshots:
+Python App Screenshots:
 
 1. ScholarSort Homepage
-
+![Homepage](screenshots/homepage.png)
 2. Merge Sort Walkthrough
-
-
-3. Scoring System and Applicant Input
-
-
-4. Applicant Database and Rankings
-
-
-5. Merge Sort Visualization
-
-
-6. Interactive Merge Sort Challenge
-
+![Merge Sort Walkthrough](screenshots/merge%20sort%20walkthrough.png)
+3. Merge Sort Walkthrough – Part 2
+![Merge Sort Walkthrough Part 2](screenshots/merge%20sort%20walkthrough%20part%202.png)
+4. Applicant Details and Scoring
+![Applicant Details](screenshots/applicant%20details.png)
+5. Applicant Database
+![Applicant Database](screenshots/exisiting%20table.png)
+6. Shortlisted Candidates
+![Shortlisted Candidates](screenshots/shortlisted%20candidates.png)
+7. Merge Sort Visualization
+![Merge Sort Visualization](screenshots/merge%20sort%20visualization.png)
+8. Merge Sort Visualization – Part 2
+![Merge Sort Visualization Part 2](screenshots/merge%20sort%20visualization%20part%202.png)
+9. Interactive Merge Sort Challenge
+![Online Game](screenshots/online%20game.png)
+10. Project Ending
+![Project Ending](screenshots/ending.png)
 
 4. Problem Breakdown & Computational Thinking
 
