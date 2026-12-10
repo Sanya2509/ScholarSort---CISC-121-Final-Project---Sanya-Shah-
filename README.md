@@ -56,6 +56,24 @@ The labels distinguish the original list, divided sublists, merge stages and fin
 Note: The demo video is relatively large (16.1 MB). If it does not open directly in your browser, please download the video to watch it.
 Alternatively, you can watch the full ScholarSort demonstration on [Google Drive](https://drive.google.com/file/d/1Ssz_EInLTdEjGc8etkgRIJF3ksXyl130/view?usp=sharing).
 
+Application Screenshots:
+
+1. ScholarSort Homepage
+
+2. Merge Sort Walkthrough
+
+
+3. Scoring System and Applicant Input
+
+
+4. Applicant Database and Rankings
+
+
+5. Merge Sort Visualization
+
+
+6. Interactive Merge Sort Challenge
+
 
 4. Problem Breakdown & Computational Thinking
 
