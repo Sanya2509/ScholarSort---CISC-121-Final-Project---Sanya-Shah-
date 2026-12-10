@@ -1,22 +1,17 @@
-
-
 import gradio as gr
 import html
 
 
-# ============================================================
-# SCHOLARSORT | CISC 121 FINAL PROJECT
-# Created by Sanya Shah | 20621675
-# ============================================================
+
+#SCHOLARSORT | CISC 121 FINAL PROJECT
+#Created by Sanya Shah | 20621675
 
 
-# ============================================================
-# 1. SCORING SYSTEM
-# ============================================================
+#1. SCORING SYSTEM
 
-# Calculate each applicant's weighted score out of 100.
+#Calculate each applicant's weighted score out of 100.
 def calculate_score(gpa, hours, essay):
-    # Convert each category into its assigned portion of the final score.
+    #Convert each category into its assigned portion of the final score.
     gpa_points = (float(gpa) / 4.3) * 40
     volunteer_points = (min(float(hours), 100) / 100) * 20
     essay_points = (float(essay) / 100) * 40
@@ -24,9 +19,9 @@ def calculate_score(gpa, hours, essay):
     return round(gpa_points + volunteer_points + essay_points, 2)
 
 
-# Validate the form entries and package them into one applicant record.
+#Validate the form entries and package them into one applicant record.
 def create_applicant(name, gpa, hours, essay):
-    # Remove extra spaces from the applicant's name.
+    #Remove extra spaces from the applicant's name.
     name = str(name or "").strip()
 
     if not name:
@@ -57,26 +52,25 @@ def create_applicant(name, gpa, hours, essay):
     }
 
 
-# ============================================================
-# 2. MERGE SORT ALGORITHM
-# ============================================================
+
+#2. MERGE SORT ALGORITHM
 
 def merge_sort(applicants):
-    # BASE CASE: A list with zero or one applicant is already sorted.
+    #BASE CASE: A list with zero or one applicant is already sorted.
     if len(applicants) <= 1:
         return applicants[:]
 
-    # DIVIDE: Split the current list into two smaller sublists.
+    #DIVIDE: Split the current list into two smaller sublists.
     middle = len(applicants) // 2
     left_half = applicants[:middle]
     right_half = applicants[middle:]
 
-    # CONQUER: Recursively sort each half before combining them.
+    #CONQUER: Recursively sort each half before combining them.
     left = merge_sort(left_half)
     right = merge_sort(right_half)
 
-    # MERGE: Compare the first remaining applicant in each half.
-    # The applicant with the higher score is placed into the result first.
+    #MERGE: Compare the first remaining applicant in each half.
+    #The applicant with the higher score is placed into the result first.
     merged = []
     left_index = 0
     right_index = 0
@@ -89,7 +83,7 @@ def merge_sort(applicants):
             merged.append(right[right_index])
             right_index += 1
 
-    # APPEND REMAINING ITEMS: The leftover half is already in sorted order.
+    #APPEND REMAINING ITEMS: The leftover half is already in sorted order.
     merged.extend(left[left_index:])
     merged.extend(right[right_index:])
 
@@ -97,11 +91,9 @@ def merge_sort(applicants):
     return merged
 
 
-# ============================================================
-# 3. STARTER APPLICANTS
-# ============================================================
+#3. STARTER APPLICANTS
 
-# Sample records shown when the application first opens.
+#Sample records shown when the application first opens.
 STARTER = [
     create_applicant("Ava Patel", 4.1, 85, 92),
     create_applicant("Noah Chen", 3.8, 100, 88),
@@ -112,7 +104,7 @@ STARTER = [
 ]
 
 
-# Convert applicant dictionaries into rows for the database table.
+#Convert applicant dictionaries into rows for the database table.
 def display_table(data):
     return [
         [a["name"], a["gpa"], a["hours"], a["essay"], a["score"]]
@@ -120,9 +112,7 @@ def display_table(data):
     ]
 
 
-# ============================================================
 # 4. SCHOLARSHIP RANKING
-# ============================================================
 
 # Create the ranked applicant cards and mark the selected shortlist.
 def display_ranking(data, top_n):
@@ -159,9 +149,7 @@ def display_ranking(data, top_n):
     return "".join(pieces)
 
 
-# ============================================================
 # 5. LIVE MERGE SORT VISUALIZATION
-# ============================================================
 
 # Build the live recursive split-and-merge tree for the current applicants.
 def visualize_merge_sort(applicants):
@@ -309,9 +297,7 @@ def visualize_merge_sort(applicants):
 
 
 
-# ============================================================
 # 6. MERGE SORT EXPLANATION + COMPACT VISUAL WALKTHROUGH
-# ============================================================
 
 def merge_sort_explanation():
     # A short teaching example, separate from the live applicant ranking.
@@ -404,9 +390,7 @@ def merge_sort_explanation():
     """
 
 
-# ============================================================
 # 7. APPLICANT MANAGEMENT
-# ============================================================
 
 # Add a validated applicant and refresh every section that depends on the data.
 def add_applicant(name, gpa, hours, essay, data):
@@ -500,9 +484,8 @@ def run_sort(data, top_n):
     )
 
 
-# ============================================================
+
 # 8. MERGE SORT QUIZ
-# ============================================================
 
 # Multiple-choice questions used by the Merge Sort learning challenge.
 QUIZ = [
@@ -688,9 +671,8 @@ def restart_quiz():
     )
 
 
-# ============================================================
+
 # 9. COMPLETE PINK GRADIENT CSS
-# ============================================================
 
 CSS = """
 
@@ -1773,9 +1755,9 @@ footer,
 """
 
 
-# ============================================================
+
 # 10. BUILD THE COMPLETE GRADIO APPLICATION
-# ============================================================
+
 
 # Create the Gradio page and define the application layout.
 with gr.Blocks(
@@ -2319,9 +2301,9 @@ with gr.Blocks(
     """)
 
 
-# ============================================================
+
 # 11. LAUNCH APPLICATION
-# ============================================================
+
 
 app.launch(
     share=True,
