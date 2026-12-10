@@ -1,14 +1,14 @@
 # ScholarSort---CISC-121-Final-Project---Sanya-Shah-
 
-ScholarSort - Scholarship Ranking System
-CISC 121 Final Project | Queen's University
-Author: Sanya Shah
+**ScholarSort - Scholarship Ranking System**
+**CISC 121 Final Project | Queen's University**
+**Author: Sanya Shah**
 
-1. Chosen Problem:
+**1. Chosen Problem:**
 ScholarSort is a scholarship applicant ranking system designed to organise applicants based on their academic performance, volunteer experience and essay scores. When evaluating multiple applicants, manually calculating scores and comparing results can be time-consuming. ScholarSort addresses this problem by calculating weighted scores and using the Merge Sort algorithm to rank applicants from highest to lowest score.
 
 
-2. Chosen Algorithm: Merge Sort
+**2. Chosen Algorithm: Merge Sort**
 Merge Sort was selected because it efficiently sorts applicant scores using a divide-and-conquer approach. The algorithm repeatedly divides the list of applicants into smaller sections, sorts those sections and merges them back together in descending order.
 
 Why Merge Sort Fits the Problem:
@@ -50,7 +50,7 @@ The Merge Sort visualisation presents the algorithm's main stages using labelled
 The labels distinguish the original list, divided sublists, merge stages and final ranking. The visualisation updates when applicants are added or deleted, allowing users to see how the applicant list is reorganised.
 
 
-3. Python App Demo Video:
+**3. Python App Demo Video:**
 [Watch the ScholarSort Demo](Demo%20Video.MP4)
 
 Note: The demo video is relatively large (16.1 MB). If it does not open directly in your browser, please download the video to watch it.
@@ -79,7 +79,9 @@ Python App Screenshots:
 10. Project Ending
 ![Project Ending](ending.png)
 
-4. Problem Breakdown & Computational Thinking
+
+
+**4. Problem Breakdown & Computational Thinking**
 
 Problem Breakdown:
 The scholarship ranking problem can be divided into the following steps:
@@ -167,7 +169,7 @@ flowchart TD
 ```
 
 
-5. Steps to Run the Application
+**5. Steps to Run the Application**
 Requirements:
 •	Python 3
 •	Gradio
@@ -183,13 +185,14 @@ python app.py
 -Open the local URL displayed in the terminal to access ScholarSort.
 
    
-6. Render Deployment
+**6. Render Deployment**
    
 **Live Application:** [ScholarSort – Scholarship Ranking System](https://scholarsort-cisc-121-final-project-sanya.onrender.com/)
 
 ScholarSort is deployed on Render and can be accessed through the link above.
 
-7. Testing & Verification
+
+**7. Testing & Verification**
 The application was tested using different applicant inputs to verify score calculations, ranking accuracy, input validation, and application functionality.
 
 Test 1: Multiple Applicants – Score Calculation and Ranking - Objective: Verify that the application correctly calculates weighted scores and ranks applicants from highest to lowest.
@@ -264,11 +267,13 @@ Evidence:
 
 
 
-8. Author & AI Acknowledgment
+**8. Author & AI Acknowledgment**
     
 Author: Sanya Shah
 Course: CISC 121 - Queen's University
+
 I developed ScholarSort as my CISC 121 final project, implementing the Merge Sort algorithm in Python and building an interactive interface using Gradio.
+
 AI Acknowledgment: ChatGPT was used as an assistance tool during development for understanding programming concepts, troubleshooting code, refining explanations and improving project documentation. The Merge Sort implementation and application were developed and reviewed as part of this project.
 
 AI Conversation Link:
