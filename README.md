@@ -224,12 +224,19 @@ Requirements:
 •	Plotly
 
 Installation:
+
 -Download this GitHub repository.
+
 -Open a terminal in the project folder.
+
 -Install the required dependencies: 
+
 pip install -r requirements.txt
+
 -Run the application:
+
 python app.py
+
 -Open the local URL displayed in the terminal to access ScholarSort.
 
    
