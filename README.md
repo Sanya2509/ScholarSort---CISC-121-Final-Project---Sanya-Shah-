@@ -130,14 +130,6 @@ flowchart TD
     M -->|View rankings| L
     N --> P(["End"])
     O --> L
-    classDef start fill:#f4dce8,stroke:#9b456c,color:#35182a,stroke-width:2px
-    classDef process fill:#f8eaf1,stroke:#ad6687,color:#35182a
-    classDef decision fill:#fce8f1,stroke:#9b456c,color:#35182a,stroke-width:2px
-    classDef result fill:#e9c7d9,stroke:#843b60,color:#35182a,stroke-width:2px
-    class A,P start
-    class B,C,E,F,G,H,I,J,K,O process
-    class D,M decision
-    class L,N result
 
 
 6. Steps to Run the Application
