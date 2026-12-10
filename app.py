@@ -1,14 +1,9 @@
 import gradio as gr
 import html
-
-
-
 #SCHOLARSORT | CISC 121 FINAL PROJECT
 #Created by Sanya Shah | 20621675
 
-
 #1. SCORING SYSTEM
-
 #Calculate each applicant's weighted score out of 100.
 def calculate_score(gpa, hours, essay):
     #Convert each category into its assigned portion of the final score.
