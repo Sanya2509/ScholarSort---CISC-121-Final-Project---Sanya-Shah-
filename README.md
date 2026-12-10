@@ -162,28 +162,46 @@ essay_score = (essay/100)*40
 final_score = gpa_score+ volunteer_score + essay_score
 
 
-Algorithm Flowchart
+Algorithm Flowchart:
 The following flowchart illustrates the ScholarSort process.
 ```mermaid
 flowchart TD
-    A(["Start ScholarSort"]) --> B["Enter applicant details"]
-    B --> C["Validate input"]
-    C --> D{"Is input valid?"}
-    D -->|No| E["Display error message"]
-    E --> B
-    D -->|Yes| F["Calculate weighted score"]
-    F --> G["Store applicant record"]
-    G --> H["Collect applicant records"]
-    H --> I["Divide list into smaller sublists"]
-    I --> J["Continue dividing until single-element lists"]
-    J --> K["Merge sublists in descending score order"]
-    K --> L["Display ranked applicants"]
-    L --> M{"Select an action"}
-    M -->|View shortlist| N["Display top-ranked applicants"]
-    M -->|Delete applicant| O["Remove selected applicant"]
-    M -->|View rankings| L
-    N --> P(["End"])
-    O --> L
+    A(["Start ScholarSort"]) --> B["Load starter applicant database"]
+    B --> C["Display applicant details and initial rankings"]
+    C --> D{"Select an action"}
+
+    D -->|Add applicant| E["Enter name, GPA, volunteer hours and essay score"]
+    E --> F{"Is input valid and name unique?"}
+    F -->|No| G["Display error message"]
+    G --> E
+    F -->|Yes| H["Calculate weighted score"]
+    H --> I["Add applicant to database"]
+    I --> J["Update rankings and visualization"]
+
+    D -->|Delete applicant| K["Select applicant from dropdown"]
+    K --> L{"Is an applicant selected?"}
+    L -->|No| M["Display selection error"]
+    M --> C
+    L -->|Yes| N["Remove applicant from database"]
+    N --> J
+
+    D -->|Run Merge Sort| O["Apply Merge Sort to applicant records"]
+    O --> P["Divide list into smaller sublists"]
+    P --> Q["Continue until single-element lists"]
+    Q --> R["Compare scores and merge in descending order"]
+    R --> S["Display ranked applicants and visualization"]
+    S --> T["Select shortlist size (1–10)"]
+    T --> U["Display shortlisted applicants"]
+    U --> D
+
+    D -->|Take quiz| V["Answer and submit quiz questions"]
+    V --> W["Display answer feedback"]
+    W --> X{"Are more questions remaining?"}
+    X -->|Yes| V
+    X -->|No| Y["Display final quiz score"]
+    Y --> D
+
+    D -->|Finish| Z(["End"])
 ```
 
 
