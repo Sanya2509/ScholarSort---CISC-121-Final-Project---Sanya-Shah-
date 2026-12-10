@@ -49,8 +49,10 @@ The Merge Sort visualisation presents the algorithm's main stages using labelled
 
 The labels distinguish the original list, divided sublists, merge stages and final ranking. The visualisation updates when applicants are added or deleted, allowing users to see how the applicant list is reorganised.
 
+
 3. Demo – Screenshots / Video
 [Watch the ScholarSort Demo](Demo%20Video.MP4)
+
 Note: The demo video is relatively large (16.1 MB). If it does not open directly in your browser, please download the video to watch it.
 Alternatively, you can watch the full ScholarSort demonstration on Google Drive - https://drive.google.com/file/d/1Ssz_EInLTdEjGc8etkgRIJF3ksXyl130/view?usp=sharing
 
