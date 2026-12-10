@@ -1,5 +1,6 @@
 import gradio as gr
 import html
+import os
 #SCHOLARSORT | CISC 121 FINAL PROJECT
 #Created by Sanya Shah | 20621675
 
@@ -2301,12 +2302,17 @@ with gr.Blocks(
 
 
 app.launch(
-    share=True,
+    server_name="0.0.0.0",
+    server_port=int(os.environ.get("PORT", 7860)),
+    share=False,
     theme=gr.themes.Base(
         primary_hue="pink",
         secondary_hue="rose",
         neutral_hue="rose"
     ),
+    css=CSS,
+    show_error=True
+)
     css=CSS,
     show_error=True
 )
