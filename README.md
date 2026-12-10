@@ -190,6 +190,29 @@ python app.py
 ScholarSort is deployed on Render and can be accessed through the link above.
 
 7. Testing & Verification
+The application was tested using different applicant inputs to verify score calculations, ranking accuracy, input validation, and application functionality.
+
+Test 1: Multiple Applicants – Score Calculation and Ranking - Objective: Verify that the application correctly calculates weighted scores and ranks applicants from highest to lowest.
+
+Test Inputs:
+
+| Applicant | GPA | Volunteer Hours | Essay Score |
+|---|---:|---:|---:|
+| Chris | 4.3 | 60 | 95 |
+| Alex | 4.0 | 80 | 90 |
+| Bella | 3.5 | 100 | 85 |
+| Diana | 3.8 | 90 | 80 |
+| Ethan | 3.2 | 70 | 75 |
+
+Expected Result: All five applicants should be added successfully, their weighted scores should be calculated correctly, and they should appear in descending order of final score.
+
+Actual Result: All five applicants were added successfully. The calculated scores matched the expected values, and the Scholarship Ranking section displayed them in the correct descending order.
+
+Status: PASS
+
+Evidence:
+![Test 1 Part 1](test%201%20part%201.png)
+![Test 1 Part 2](test%201%20part%202.png)
 
 8. Author & AI Acknowledgment
     
