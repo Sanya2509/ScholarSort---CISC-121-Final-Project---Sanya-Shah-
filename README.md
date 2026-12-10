@@ -50,9 +50,9 @@ The Merge Sort visualisation presents the algorithm's main stages using labelled
 The labels distinguish the original list, divided sublists, merge stages and final ranking. The visualisation updates when applicants are added or deleted, allowing users to see how the applicant list is reorganised.
 
 3. Demo – Screenshots / Video
-[Watch the ScholarSort Demo](Demo%20Video.mp4)
+[Watch the ScholarSort Demo](./Demo%20Video.MP4)
 
-4. Problem Breakdown & Computational Thinking
+5. Problem Breakdown & Computational Thinking
 
 Problem Breakdown:
 The scholarship ranking problem can be divided into the following steps:
