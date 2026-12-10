@@ -11,6 +11,9 @@
 ScholarSort is a scholarship applicant ranking system designed to organise applicants based on their academic performance, volunteer experience and essay scores. When evaluating multiple applicants, manually calculating scores and comparing results can be time-consuming. ScholarSort addresses this problem by calculating weighted scores and using the Merge Sort algorithm to rank applicants from highest to lowest score.
 
 
+-Why I Chose This Problem?
+
+Having personally applied for scholarships and received a scholarship from Queen’s University, I found this problem particularly interesting because I understand the importance of scholarship opportunities and the application process. I wanted to explore how technology could make the process of evaluating and ranking applicants more organised and efficient. This project allowed me to connect a real-life experience with my interest in computing by developing a system that considers multiple applicant criteria and automatically ranks candidates based on their weighted scores.
 
 **2. Chosen Algorithm: Merge Sort**
 Merge Sort was selected because it efficiently sorts applicant scores using a divide-and-conquer approach. The algorithm repeatedly divides the list of applicants into smaller sections, sorts those sections and merges them back together in descending order.
