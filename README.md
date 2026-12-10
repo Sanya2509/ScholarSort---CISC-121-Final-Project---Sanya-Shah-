@@ -214,6 +214,24 @@ Evidence:
 ![Test 1 Part 1](test%201%20part%201.png)
 ![Test 1 Part 2](test%201%20part%202.png)
 
+
+
+Test 2: Invalid Input Handling
+Objective: Verify that the application rejects invalid GPA values.
+
+Test Input: GPA of 4.9 (above the permitted maximum of 4.3).
+
+Expected Result: The application should reject the applicant and display a validation error.
+
+Actual Result: The application displayed "Error: GPA must be between 0 and 4.3." and rejected the invalid entry.
+
+Status: PASS
+
+Evidence:
+![Test 2 - Invalid Input](test%202%20invalid%20input.png)
+
+
+
 8. Author & AI Acknowledgment
     
 Author: Sanya Shah
