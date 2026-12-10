@@ -130,12 +130,14 @@ Merge Sort repeatedly follows the same pattern: divide a list into smaller halve
 The application focuses on the information necessary to rank applicants: their names and calculated scores. The GPA, volunteer hours and essay score are used to calculate the final weighted score. The visualisation shows the original list, divisions, merging stages and final rankings, while internal implementation details such as recursive function calls and index updates are not displayed.
 
 4. Algorithm Design
+   
 The application follows an input-processing-output structure:
 Input: The user enters applicant details through the Gradio interface.
 Processing: ScholarSort validates the information, calculates weighted scores and applies Merge Sort.
 Output: The application displays the ranked applicants, shortlist and Merge Sort visualisation.
 
 5. Data Types and Structures
+   
 ScholarSort uses:
 -Strings: Applicant names.
 -Floating-point numbers: GPA, essay scores and calculated weighted scores.
