@@ -2313,6 +2313,3 @@ app.launch(
     css=CSS,
     show_error=True
 )
-    css=CSS,
-    show_error=True
-)
