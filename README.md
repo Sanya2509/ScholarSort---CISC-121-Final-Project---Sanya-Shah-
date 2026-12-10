@@ -242,6 +242,7 @@ Actual Result: The application displayed "Value 11 is greater than maximum value
 Status: PASS
 
 Evidence:
+
 ![Test 3 - Slider Boundary Validation](test%203%20slider%20boundary.png)
 
 
