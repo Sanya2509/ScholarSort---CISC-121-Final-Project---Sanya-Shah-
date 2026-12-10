@@ -39,11 +39,14 @@ The application assumes that:
 
 -Volunteer hours contribute up to the maximum allocated 20 points.
 
-Preconditions and Input Validation:
+
+
+a.Preconditions and Input Validation:
 
 The applicant list does not need to be sorted before Merge Sort runs. The algorithm accepts applicants in any order and produces a ranked list from highest to lowest.
 
 Before an applicant is added, ScholarSort checks that:
+
 -The applicant's name is not empty.
 
 -GPA is provided and falls between 0 and 4.3.
@@ -54,7 +57,7 @@ Before an applicant is added, ScholarSort checks that:
 
 If an entry is missing or outside the permitted range, the application displays a validation error instead of adding the applicant. Once the information is valid, the application calculates the weighted score and stores the applicant's record.
 
-What the User Sees During the Merge Sort Simulation
+b. What the User Sees During the Merge Sort Simulation
 The Merge Sort visualisation presents the algorithm's main stages using labelled groups of applicants:
 -Original Applicant List: Displays the applicants before the recursive divisions begin.
 
