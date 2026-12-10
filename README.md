@@ -78,8 +78,8 @@ python app.py
 5.	Open the local URL displayed in the terminal to access ScholarSort.
 6. Render Deployment
    
-Live Application: 
-The deployed application allows users to access ScholarSort through a web browser.
+**Live Application:** [ScholarSort – Scholarship Ranking System](https://scholarsort-cisc-121-final-project-sanya.onrender.com/)
+ScholarSort is deployed on Render and can be accessed through the link above.
 
 8. Testing & Verification
 
