@@ -6,8 +6,11 @@
 
 
 
+
 **1. Chosen Problem:**
 ScholarSort is a scholarship applicant ranking system designed to organise applicants based on their academic performance, volunteer experience and essay scores. When evaluating multiple applicants, manually calculating scores and comparing results can be time-consuming. ScholarSort addresses this problem by calculating weighted scores and using the Merge Sort algorithm to rank applicants from highest to lowest score.
+
+
 
 
 
