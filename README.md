@@ -59,25 +59,25 @@ Alternatively, you can watch the full ScholarSort demonstration on [Google Drive
 Python App Screenshots:
 
 1. ScholarSort Homepage
-![Homepage](screenshots/homepage.png)
+![Homepage](homepage.png)
 2. Merge Sort Walkthrough
-![Merge Sort Walkthrough](screenshots/merge%20sort%20walkthrough.png)
+![Merge Sort Walkthrough](merge%20sort%20walkthrough.png)
 3. Merge Sort Walkthrough – Part 2
-![Merge Sort Walkthrough Part 2](screenshots/merge%20sort%20walkthrough%20part%202.png)
+![Merge Sort Walkthrough Part 2](merge%20sort%20walkthrough%20part%202.png)
 4. Applicant Details and Scoring
-![Applicant Details](screenshots/applicant%20details.png)
+![Applicant Details](applicant%20details.png)
 5. Applicant Database
-![Applicant Database](screenshots/exisiting%20table.png)
+![Applicant Database](exisiting%20table.png)
 6. Shortlisted Candidates
-![Shortlisted Candidates](screenshots/shortlisted%20candidates.png)
+![Shortlisted Candidates](shortlisted%20candidates.png)
 7. Merge Sort Visualization
-![Merge Sort Visualization](screenshots/merge%20sort%20visualization.png)
+![Merge Sort Visualization](merge%20sort%20visualization.png)
 8. Merge Sort Visualization – Part 2
-![Merge Sort Visualization Part 2](screenshots/merge%20sort%20visualization%20part%202.png)
+![Merge Sort Visualization Part 2](merge%20sort%20visualization%20part%202.png)
 9. Interactive Merge Sort Challenge
-![Online Game](screenshots/online%20game.png)
+![Online Game](online%20game.png)
 10. Project Ending
-![Project Ending](screenshots/ending.png)
+![Project Ending](ending.png)
 
 4. Problem Breakdown & Computational Thinking
 
