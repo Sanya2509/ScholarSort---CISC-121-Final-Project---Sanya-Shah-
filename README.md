@@ -231,6 +231,19 @@ Evidence:
 ![Test 2 - Invalid Input](test%202%20invalid%20input.png)
 
 
+Test 3: Shortlist Slider – Boundary Validation
+Objective: Verify that the shortlist slider prevents users from selecting a value above its maximum limit.
+Test Input: Shortlist size of 11 (maximum allowed: 10).
+
+Expected Result: The application should reject the value and display an error.
+
+Actual Result: The application displayed "Value 11 is greater than maximum value 10."
+
+Status: PASS
+
+Evidence:
+![Test 3 - Slider Boundary Validation](test%203%20slider%20boundary.png)
+
 
 8. Author & AI Acknowledgment
     
