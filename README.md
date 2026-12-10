@@ -67,9 +67,9 @@ Python App Screenshots:
 4. Applicant Details and Scoring
 ![Applicant Details](applicant%20details.png)
 5. Applicant Database\
-![Applicant Database](applicant%20database.png)\
+![Applicant Database](applicant%20database.png)
 6. Scholarship Ranking\
-![Scholarship Ranking](scholarship%20ranking.png)\
+![Scholarship Ranking](scholarship%20ranking.png)
 7. Merge Sort Visualization
 ![Merge Sort Visualization](merge%20sort%20visualization.png)
 8. Merge Sort Visualization – Part 2
